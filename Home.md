@@ -1,1 +1,1 @@
-Welcome to the M-Audio-CODE-Pro-For-Reason-Studio wiki!
+Bienvenue sur le wiki de M-Audio-CODE-Pro-For-Reason-Studio!
