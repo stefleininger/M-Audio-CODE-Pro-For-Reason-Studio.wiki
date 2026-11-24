@@ -1,0 +1,1 @@
+Retrouvez l'intégralité des paramètres assignables à des contrôles pour les principaux instruments, synthétiseurs, samplers, drum machines, effets et mixeurs
